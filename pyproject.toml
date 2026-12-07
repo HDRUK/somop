@@ -26,5 +26,7 @@ somop = "somop.cli:main"
 
 [tool.setuptools]
 package-dir = {"" = "."}
-packages = ["somop"]
 include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["somop*"]
