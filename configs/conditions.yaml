@@ -56,7 +56,7 @@ condition:
     # Endocrine / rheum / immune / derm
     - concept_id: 262 # Hypothyroidism
       p: 0.10
-    - concept_id: 135048 # Rheumatoid arthritis
+    - concept_id: 80809 # Rheumatoid arthritis
       p: 0.025
     - concept_id: 444100 # Psoriasis
       p: 0.03
@@ -80,7 +80,7 @@ condition:
     # Musculoskeletal / bone
     - concept_id: 4182210 # Osteoarthritis
       p: 0.22
-    - concept_id: 4182215 # Osteoporosis
+    - concept_id: 80502 # Osteoporosis
       p: 0.06
 
     # Weight / sleep / vitamin
@@ -109,4 +109,23 @@ observation:
   enabled: false
 
 measurement:
-  enabled: false
+  enabled: true
+  items:
+    - concept_id: 745511 # Tau, phosphorylated, pTau217
+      unit_concept_id: 8845 # pg/mL
+      p: 0.60
+      dist: lognormal
+      param1: -1.05
+      param2: 0.6
+    - concept_id: 745751 # Neurofilament light chain (NfL)
+      unit_concept_id: 8845 # pg/mL
+      p: 0.60
+      dist: lognormal
+      param1: 2.7
+      param2: 0.5
+    - concept_id: 35957802 # GFAP (glial fibrillary acidic protein) gene variant measurement
+      unit_concept_id: 8845 # pg/mL
+      p: 0.60
+      dist: lognormal
+      param1: 4.8
+      param2: 0.5

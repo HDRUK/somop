@@ -83,7 +83,7 @@ somop run --config configs/conditions.yaml \
 **With an external Postgres** (e.g. a persistent dev DB):
 
 ```bash
-somop generate --config configs/mortality_conditions.yaml --concepts ./data/CONCEPT.csv
+somop generate --config configs/mortality_conditions.yaml --concepts ./vocab/CONCEPT.csv
 
 somop run \
   --config configs/mortality_conditions.yaml \
@@ -136,7 +136,7 @@ api_username: admin@example.com
 api_password: secret
 db_password: postgres
 # bunny_build: ../bunny/hutch-bunny
-# concepts: ./data/CONCEPT.csv
+# concepts: ./vocab/CONCEPT.csv
 bunny_a_interval: 5   # optional: default polling interval (seconds) for all bunny-a instances
 bunny_b_interval: 20  # optional: default polling interval (seconds) for all bunny-b instances
 
@@ -246,6 +246,21 @@ interactions:
   after_condition:
     observation: 1.3
 ```
+
+---
+
+## Concept table
+
+`vocab/CONCEPT.csv` holds every concept referenced by the configs in `configs/` and nothing
+else. Pass it with `--concepts` so Bunny and Daphne can resolve concept names. Rebuild it from
+a full Athena vocabulary download whenever a config gains new concept IDs:
+
+```bash
+python scripts/build_concepts.py --source /path/to/athena/CONCEPT.csv --out vocab/CONCEPT.csv
+```
+
+See [docs/CONFIGURATION/concepts.md](docs/CONFIGURATION/concepts.md) for details and the list
+of config concept IDs that no vocabulary contains.
 
 ---
 
