@@ -81,7 +81,7 @@ def build_load_compose(
                 "POSTGRES_DB": db_name,
             },
             "healthcheck": {
-                "test": ["CMD-SHELL", "pg_isready -U postgres"],
+                "test": ["CMD-SHELL", f"pg_isready -h 127.0.0.1 -U postgres -d {db_name}"],
                 "interval": "5s",
                 "timeout": "5s",
                 "retries": 10,
@@ -209,7 +209,7 @@ def _build_dataset_services(
                 "POSTGRES_DB": db_name,
             },
             "healthcheck": {
-                "test": ["CMD-SHELL", "pg_isready -U postgres"],
+                "test": ["CMD-SHELL", f"pg_isready -h 127.0.0.1 -U postgres -d {db_name}"],
                 "interval": "5s",
                 "timeout": "5s",
                 "retries": 10,

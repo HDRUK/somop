@@ -68,45 +68,53 @@ specimen:
     - concept_id: 4332531
       concept_name: Urine cytologic material
       p: 0.60
-    - concept_id: 4332531
-      concept_name: Urine cytologic material
-      p: 0.40
-    - concept_id: 4332531
-      concept_name: Urine cytologic material
-      p: 0.25
+      min_per_person: 1
+      max_per_person: 20
     - concept_id: 4004342
       concept_name: Urinary bladder cytologic material
       p: 0.30
-    - concept_id: 4004342
-      concept_name: Urinary bladder cytologic material
-      p: 0.20
+      min_per_person: 1
+      max_per_person: 12
     - concept_id: 4006635
       concept_name: Upper respiratory tract cytologic material
       p: 0.30
-    - concept_id: 4006635
-      concept_name: Upper respiratory tract cytologic material
-      p: 0.20
+      min_per_person: 1
+      max_per_person: 10
     - concept_id: 4004344
       concept_name: Urinary tract cytologic material
       p: 0.15
+      min_per_person: 1
+      max_per_person: 8
     - concept_id: 4006647
       concept_name: Upper urinary tract cytologic material
       p: 0.08
+      min_per_person: 1
+      max_per_person: 5
     - concept_id: 4004346
       concept_name: Ureter cytologic material
       p: 0.05
+      min_per_person: 1
+      max_per_person: 4
     - concept_id: 4007441
       concept_name: Urethra cytologic material
       p: 0.05
+      min_per_person: 1
+      max_per_person: 4
     - concept_id: 4006641
       concept_name: Tracheal cytologic material
       p: 0.08
+      min_per_person: 1
+      max_per_person: 6
     - concept_id: 4021538
       concept_name: Upper aerodigestive tract cytologic material
       p: 0.06
+      min_per_person: 1
+      max_per_person: 5
     - concept_id: 4007308
       concept_name: Vocal cord cytologic material
       p: 0.03
+      min_per_person: 1
+      max_per_person: 3
 
 death:
   enabled: false
