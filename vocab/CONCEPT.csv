@@ -7678,6 +7678,8 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 743792	venlafaxine 75 MG Extended Release Oral Tablet	Drug	RxNorm	Clinical Drug	S	431754	19700101	20991231	
 745317	ergoloid mesylates, USP 4.5 MG Oral Tablet	Drug	RxNorm	Clinical Drug	S	246231	19700101	20991231	
 745466	valproate	Drug	RxNorm	Ingredient	S	40254	19700101	20991231	
+745511		Measurement	CPT4	CPT4	S	0479U	20250505	20991231	
+745751		Measurement	CPT4	CPT4	S	83884	20250505	20991231	
 746550	SARS-CoV-2 (COVID-19) vaccine, mRNA-1273 OMICRON (XBB.1.5) 0.1 MG/ML Prefilled Syringe [Spikevax 2023-2024]	Drug	RxNorm	Branded Drug	S	2664818	20240102	20991231	
 746564	SARS-CoV-2 (COVID-19) vaccine, mRNA-BNT162b2 OMICRON (XBB.1.5) 0.1 MG/ML Injection [Comirnaty 2023-2024]	Drug	RxNorm	Branded Drug	S	2664847	20240102	20991231	
 750142	ethosuximide 50 MG/ML Oral Solution	Drug	RxNorm	Clinical Drug	S	251322	19700101	20991231	
@@ -9121,7 +9123,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 1972591	0.3 ML epinephrine 1.67 MG/ML Prefilled Syringe [Anapen] by Bioprojet	Drug	RxNorm Extension	Marketed Product	S	OMOP5165158	20220128	20991231	
 1973074	10 ML crizanlizumab 10 MG/ML Injectable Solution	Drug	RxNorm Extension	Quant Clinical Drug	S	OMOP5165635	20220128	20991231	
 2011661	povidone-iodine 200 MG Vaginal Suppository	Drug	RxNorm Extension	Clinical Drug	S	OMOP4950217	20200731	20991231	
-2012195	norethindrone 5 MG Oral Tablet [PRIMOLUT-N] by Bayer	Drug	RxNorm Extension	Marketed Product	S	OMOP4956685	20200731	20991231	
+2012195	norethindrone 5 MG Oral Tablet [PRIMOLUT-N] by Bayer	Drug	RxNorm Extension	Marketed Product		OMOP4956685	20200731	20260605	U
 2029726	2 ML fluticasone 1 MG/ML Inhalation Solution [FLIXOTIDE NEBULES] by Glaxosmithkline	Drug	RxNorm Extension	Marketed Product		OMOP4928465	20200731	20260114	U
 2029727	2 ML fluticasone 0.25 MG/ML Inhalation Solution [FLIXOTIDE NEBULES] by Glaxosmithkline	Drug	RxNorm Extension	Marketed Product		OMOP4928466	20200731	20260114	U
 2029821	2 ML ipratropium 0.25 MG/ML Inhalation Solution [ATROVENT UDV] by Boehringer Ingelheim	Drug	RxNorm Extension	Marketed Product	S	OMOP4928566	20200731	20991231	
@@ -9130,6 +9132,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 2062686	amlodipine 10 MG / hydrochlorothiazide 25 MG / olmesartan 40 MG Oral Tablet [SEVIKAR HCT] by Daiichi Sankyo	Drug	RxNorm Extension	Marketed Product		OMOP4963930	20200731	20260114	U
 2062761	amlodipine 5 MG / hydrochlorothiazide 25 MG / olmesartan 40 MG Oral Tablet [SEVIKAR HCT] by Daiichi Sankyo	Drug	RxNorm Extension	Marketed Product		OMOP4964011	20200731	20260114	U
 2069075	mefenamate 250 MG Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP4970545	20200731	20991231	
+2514505		Procedure	CPT4	CPT4	S	99367	20080401	20991231	
 2903059	10 ML Doxorubicin pegylated liposomal 2 MG/ML Injection	Drug	RxNorm Extension	Quant Clinical Drug	S	OMOP5119909	20210630	20991231	
 2907409	500 ML glucose 40 MG/ML / sodium chloride 1.8 MG/ML Injection by Fresenius Kabi	Drug	RxNorm Extension	Marketed Product	S	OMOP5124160	20210630	20991231	
 2910465	salicylate choline 0.087 MG/MG Oral Gel	Drug	RxNorm Extension	Clinical Drug		OMOP5127218	20210630	20260113	D
@@ -69487,7 +69490,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 21123925	Carbimazole 1 MG/ML Oral Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP415186	20170824	20991231	
 21124029	Tinidazole 500 MG Oral Tablet [Fasigyn] by Pfizer	Drug	RxNorm Extension	Marketed Product	S	OMOP252699	20170824	20991231	
 21124179	emtricitabine 200 MG / Rilpivirine 25 MG / tenofovir disoproxil 250 MG Oral Tablet [Eviplera] by Gilead	Drug	RxNorm Extension	Marketed Product	S	OMOP255495	20170824	20991231	
-21124225	atomoxetine 4 MG/ML Oral Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP256375	20170824	20991231	
+21124225	atomoxetine 4 MG/ML Oral Solution	Drug	RxNorm Extension	Clinical Drug		OMOP256375	20170824	20260605	U
 21124269	frovatriptan 2.5 MG Oral Tablet [Migard] by A Menarini	Drug	RxNorm Extension	Marketed Product	S	OMOP257206	20170824	20991231	
 21124402	pregabalin 75 MG Oral Capsule [Rewisca] by Consilient	Drug	RxNorm Extension	Marketed Product	S	OMOP259631	20170824	20991231	
 21124426	ciclesonide 0.08 MG/ACTUAT Inhalant Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP260044	20170824	20991231	
@@ -73937,7 +73940,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36054328	1 ML galcanezumab 120 MG/ML Injectable Solution [Emgality] by Eli Lilly	Drug	RxNorm Extension	Marketed Product	S	OMOP4979560	20200817	20991231	
 36054331	1 ML galcanezumab 120 MG/ML Injectable Solution	Drug	RxNorm Extension	Quant Clinical Drug	S	OMOP4979563	20200817	20991231	
 36054346	1 ML cholecalciferol 50000 UNT/ML Oral Solution	Drug	RxNorm Extension	Quant Clinical Drug		OMOP4979583	20200817	20260114	U
-36054373	1 ML hepatitis B surface antigen vaccine 0.02 MG/ML Injectable Suspension [Engerix-B] by Glaxosmithkline	Drug	RxNorm Extension	Marketed Product	S	OMOP4979614	20200817	20991231	
+36054373	1 ML hepatitis B surface antigen vaccine 0.02 MG/ML Injectable Suspension [Engerix-B] by Glaxosmithkline	Drug	RxNorm Extension	Marketed Product		OMOP4979614	20200817	20260605	U
 36054384	1 ML cosyntropin 1 MG/ML Injectable Suspension [Synacthen Depot] by Atnahs	Drug	RxNorm Extension	Marketed Product	S	OMOP4979625	20200817	20991231	
 36054387	1 ML cosyntropin 0.25 MG/ML Injectable Solution [Synacthen] by Atnahs	Drug	RxNorm Extension	Marketed Product	S	OMOP4979628	20200817	20991231	
 36054436	1 ML carbidopa 5 MG/ML / levodopa 20 MG/ML Topical Gel [Duodopa] by Abbvie	Drug	RxNorm Extension	Marketed Product	S	OMOP4979681	20200817	20991231	
@@ -73989,7 +73992,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36057006	hydrocortisone 0.01 MG/MG Topical Cream [Mildison Lipocream] by Karo	Drug	RxNorm Extension	Marketed Product	S	OMOP4982481	20200817	20991231	
 36057015	tafluprost 0.015 MG/ML Ophthalmic Solution [Saflutan] by Santen	Drug	RxNorm Extension	Marketed Product	S	OMOP4982491	20200817	20991231	
 36057021	ivacaftor 25 MG Oral Granules [Kalydeco] by Vertex	Drug	RxNorm Extension	Marketed Product	S	OMOP4982497	20200817	20991231	
-36057043	nonoxynol-9 0.02 MG/MG Topical Gel [Gynol II] by Janssen	Drug	RxNorm Extension	Marketed Product	S	OMOP4982519	20200817	20991231	
+36057043	nonoxynol-9 0.02 MG/MG Topical Gel [Gynol II] by Janssen	Drug	RxNorm Extension	Marketed Product		OMOP4982519	20200817	20260605	U
 36057078	mesalamine 400 MG Delayed Release Oral Tablet [Zintasa] by Morningside	Drug	RxNorm Extension	Marketed Product	S	OMOP4982559	20200817	20991231	
 36057098	sodium chloride 50 MG/ML Ophthalmic Solution [Hyper-Sal] by Ennogen	Drug	RxNorm Extension	Marketed Product	S	OMOP4982583	20200817	20991231	
 36057100	sodium chloride 50 MG/ML Ophthalmic Solution [PF] by Aspire	Drug	RxNorm Extension	Marketed Product	S	OMOP4982585	20200817	20991231	
@@ -74065,8 +74068,8 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36058793	metoclopramide 15 MG Extended Release Oral Capsule [Maxolon] by Amdipharm	Drug	RxNorm Extension	Marketed Product	S	OMOP4984449	20200817	20991231	
 36058923	calamine 0.015 MG/MG / dimethicone 0.2 MG/MG / zinc oxide 0.075 MG/MG Topical Cream [Vasogen] by Forest Labs	Drug	RxNorm Extension	Marketed Product	S	OMOP4984584	20200817	20991231	
 36058954	bimatoprost 0.3 MG/ML / timolol 5 MG/ML Ophthalmic Solution [Eyzeetan] by Aspire	Drug	RxNorm Extension	Marketed Product	S	OMOP4984614	20200817	20991231	
-36058968	timolol 5 MG/ML Ophthalmic Gel [Timoptol LA] by Santen	Drug	RxNorm Extension	Marketed Product	S	OMOP4984629	20200817	20991231	
-36058971	timolol 2.5 MG/ML Ophthalmic Gel [Timoptol LA] by Santen	Drug	RxNorm Extension	Marketed Product	S	OMOP4984632	20200817	20991231	
+36058968	timolol 5 MG/ML Ophthalmic Gel [Timoptol LA] by Santen	Drug	RxNorm Extension	Marketed Product		OMOP4984629	20200817	20260605	U
+36058971	timolol 2.5 MG/ML Ophthalmic Gel [Timoptol LA] by Santen	Drug	RxNorm Extension	Marketed Product		OMOP4984632	20200817	20260605	U
 36058978	colistin 1660000 UNT Inhalation Powder [Colobreathe] by TEVA	Drug	RxNorm Extension	Marketed Product	S	OMOP4984640	20200817	20991231	
 36058981	colistin 1660000 UNT Inhalation Powder	Drug	RxNorm Extension	Clinical Drug	S	OMOP4984643	20200817	20991231	
 36058997	paraffin 634 MG/ML Topical Solution [Oilatum] by Thornton & Ross	Drug	RxNorm Extension	Marketed Product	S	OMOP4984663	20200817	20991231	
@@ -74117,11 +74120,11 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36059800	gliclazide 160 MG Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP4985567	20200817	20991231	
 36059815	gliclazide 60 MG Extended Release Oral Tablet [Bilxona] by Accord	Drug	RxNorm Extension	Marketed Product	S	OMOP4985582	20200817	20991231	
 36059827	gliclazide 30 MG Extended Release Oral Tablet [Bilxona] by Accord	Drug	RxNorm Extension	Marketed Product	S	OMOP4985594	20200817	20991231	
-36059884	alpha tocopherol 400 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product	S	OMOP4985655	20200817	20991231	
+36059884	alpha tocopherol 400 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product		OMOP4985655	20200817	20260605	U
 36059896	alpha tocopherol 200 MG Oral Tablet [Ephynal] by Bayer	Drug	RxNorm Extension	Marketed Product		OMOP4985667	20200817	20260114	U
-36059903	alpha tocopherol 200 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product	S	OMOP4985674	20200817	20991231	
+36059903	alpha tocopherol 200 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product		OMOP4985674	20200817	20260605	U
 36059916	alpha tocopherol 100 MG Chewable Tablet [Ephynal]	Drug	RxNorm Extension	Branded Drug		OMOP4985687	20200817	20260114	U
-36059920	alpha tocopherol 75 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product	S	OMOP4985691	20200817	20991231	
+36059920	alpha tocopherol 75 UNT Oral Capsule [Vita E] by Typharm	Drug	RxNorm Extension	Marketed Product		OMOP4985691	20200817	20260605	U
 36059928	alpha tocopherol 50 MG Oral Tablet [Ephynal] by Bayer	Drug	RxNorm Extension	Marketed Product		OMOP4985703	20200817	20260114	U
 36059977	ammonium salicylate 10 MG/ML / camphor 6 MG/ML / menthol 14 MG/ML / salicylic acid 5.4 MG/ML Nasal Spray [Radian B Pain Relief] by Thornton & Ross	Drug	RxNorm Extension	Marketed Product	S	OMOP4985755	20200817	20991231	
 36059985	dibucaine 0.005 MG/MG / fluocortolone 0.00187 MG/MG Topical Ointment [Ultraproct] by Meadow	Drug	RxNorm Extension	Marketed Product	S	OMOP4985763	20200817	20991231	
@@ -74155,7 +74158,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36060501	peanut oil 130000 MG Rectal Solution [Fletchers] by Forest Labs	Drug	RxNorm Extension	Marketed Product	S	OMOP4986321	20200817	20991231	
 36060514	peanut oil 130000 MG Rectal Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP4986334	20200817	20991231	
 36060560	alginic acid 50 MG/ML / calcium carbonate 32.5 MG/ML / sodium bicarbonate 21.8 MG/ML Oral Suspension [Gaviscon Double Action] by Reckitt Benckiser	Drug	RxNorm Extension	Marketed Product	S	OMOP4986394	20200817	20991231	
-36060631	oxprenolol 160 MG Extended Release Oral Tablet [Slow Trasicor] by AMCo	Drug	RxNorm Extension	Marketed Product	S	OMOP4986473	20200817	20991231	
+36060631	oxprenolol 160 MG Extended Release Oral Tablet [Slow Trasicor] by AMCo	Drug	RxNorm Extension	Marketed Product		OMOP4986473	20200817	20260605	U
 36060639	biotin 5 MG Oral Tablet [BiotEss] by Essential	Drug	RxNorm Extension	Marketed Product	S	OMOP4986481	20200817	20991231	
 36060645	clodronic acid 800 MG Oral Tablet [Clasteon] by Kent	Drug	RxNorm Extension	Marketed Product	S	OMOP4986487	20200817	20991231	
 36060658	acenocoumarol 1 MG Oral Tablet [Sinthrome] by Norgine	Drug	RxNorm Extension	Marketed Product	S	OMOP4986500	20200817	20991231	
@@ -74259,10 +74262,10 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36063551	cinacalcet 1 MG Oral Granules	Drug	RxNorm Extension	Clinical Drug	S	OMOP4989674	20200817	20991231	
 36063555	atorvastatin 80 MG Oral Tablet [Lipitor] by Upjohn Products	Drug	RxNorm Extension	Marketed Product	S	OMOP4989678	20200817	20991231	
 36063588	atorvastatin 20 MG Oral Tablet [Lipitor] by Upjohn Products	Drug	RxNorm Extension	Marketed Product	S	OMOP4989711	20200817	20991231	
-36063613	follitropin alfa 1050 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product	S	OMOP4989741	20200817	20991231	
-36063618	follitropin alfa 450 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product	S	OMOP4989746	20200817	20991231	
-36063627	follitropin alfa 150 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product	S	OMOP4989754	20200817	20991231	
-36063639	follitropin alfa 75 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product	S	OMOP4989767	20200817	20991231	
+36063613	follitropin alfa 1050 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product		OMOP4989741	20200817	20260605	U
+36063618	follitropin alfa 450 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product		OMOP4989746	20200817	20260605	U
+36063627	follitropin alfa 150 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product		OMOP4989754	20200817	20260605	U
+36063639	follitropin alfa 75 UNT Injectable Solution [Gonal F] by Merck	Drug	RxNorm Extension	Marketed Product		OMOP4989767	20200817	20260605	U
 36063652	simvastatin 80 MG Oral Tablet [Simvador] by Dexcel-Pharma	Drug	RxNorm Extension	Marketed Product	S	OMOP4989780	20200817	20991231	
 36063664	simvastatin 10 MG Oral Tablet [Simvador] by Dexcel-Pharma	Drug	RxNorm Extension	Marketed Product	S	OMOP4989792	20200817	20991231	
 36063769	ethinyl estradiol 2.7 MG / etonogestrel 11.7 MG Vaginal delivery system [SyreniRing] by Crescent	Drug	RxNorm Extension	Marketed Product	S	OMOP4989903	20200817	20991231	
@@ -78071,7 +78074,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 36951656	urea 100 MG/ML Topical Cream [Nutraplus] by Galderma	Drug	RxNorm Extension	Marketed Product		OMOP5182623	20230522	20260114	U
 36951668	atenolol 5 MG/ML Oral Solution [Tenormin] by Astrazeneca	Drug	RxNorm Extension	Marketed Product		OMOP5189945	20230522	20260114	U
 36951695	norgestrel 0.075 MG Oral Tablet [Neogest] by Schoening	Drug	RxNorm Extension	Marketed Product	S	OMOP5195365	20230522	20991231	
-36951701	estriol 0.5 MG Vaginal Suppository [Ortho Gynest] by Janssen	Drug	RxNorm Extension	Marketed Product	S	OMOP5204188	20230522	20991231	
+36951701	estriol 0.5 MG Vaginal Suppository [Ortho Gynest] by Janssen	Drug	RxNorm Extension	Marketed Product		OMOP5204188	20230522	20260605	U
 36951755	betaxolol 5 MG/ML Ophthalmic Solution [Betoptic] by Immedica	Drug	RxNorm Extension	Marketed Product	S	OMOP5190670	20230522	20991231	
 36951792	rifampin 300 MG Oral Capsule [Rimactane] by Sandoz	Drug	RxNorm Extension	Marketed Product		OMOP5201177	20230522	20260114	U
 36951812	ceftazidime 1000 MG Injectable Solution [Fortum] by Sandoz	Drug	RxNorm Extension	Marketed Product	S	OMOP5201269	20230522	20991231	
@@ -87256,7 +87259,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 40896083	velaglucerase alfa 400 UNT Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2094045	20170824	20991231	
 40896955	Pimecrolimus 0.01 MG/MG Topical Cream	Drug	RxNorm Extension	Clinical Drug	S	OMOP2094917	20170824	20991231	
 40899932	C1 esterase inhibitor 500 UNT Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2097894	20170824	20991231	
-40907732	glycopyrronium 1 MG Oral Tablet [Robinul]	Drug	RxNorm Extension	Branded Drug	S	OMOP2105694	20170824	20991231	
+40907732	glycopyrronium 1 MG Oral Tablet [Robinul]	Drug	RxNorm Extension	Branded Drug		OMOP2105694	20170824	20260605	U
 40927375	Tacrolimus 0.2 MG Oral Granules	Drug	RxNorm Extension	Clinical Drug	S	OMOP2125337	20170824	20991231	
 40928442	Mitomycin 40 MG Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2126404	20170824	20991231	
 40930191	dalbavancin 500 MG Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2128153	20170824	20991231	
@@ -87268,7 +87271,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 40959464	paliperidone 6 MG Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP2157426	20170824	20991231	
 40961084	Esomeprazole 40 MG Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2159046	20170824	20991231	
 40962883	Amphotericin B 50 MG Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2160845	20170824	20991231	
-40970105	glycopyrronium 2 MG Oral Tablet [Robinul]	Drug	RxNorm Extension	Branded Drug	S	OMOP2168067	20170824	20991231	
+40970105	glycopyrronium 2 MG Oral Tablet [Robinul]	Drug	RxNorm Extension	Branded Drug		OMOP2168067	20170824	20260605	U
 40989532	voriconazole 100 MG Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP2187494	20170824	20991231	
 40990137	Salicylic Acid 0.1 MG/MG Topical Cream	Drug	RxNorm Extension	Clinical Drug	S	OMOP2188099	20170824	20991231	
 40991012	Mitomycin 10 MG Injectable Solution	Drug	RxNorm Extension	Clinical Drug	S	OMOP2188974	20170824	20991231	
@@ -89023,7 +89026,7 @@ concept_id	concept_name	domain_id	vocabulary_id	concept_class_id	standard_concep
 43040033	5 ML patisiran 2 MG/ML Injectable Solution	Drug	RxNorm Extension	Quant Clinical Drug	S	OMOP4855067	20191006	20991231	
 43042670	50 ML rituximab 10 MG/ML Injectable Solution [Truxima] by Celltrion	Drug	RxNorm Extension	Marketed Product	S	OMOP4857689	20191006	20991231	
 43133241	Carbidopa 25 MG / entacapone 200 MG / Levodopa 100 MG Delayed Release Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP460204	20170824	20991231	
-43135842	Amorolfine 50 MG/ML Medicated Nail Polish	Drug	RxNorm Extension	Clinical Drug	S	OMOP456198	20170824	20991231	
+43135842	Amorolfine 50 MG/ML Medicated Nail Polish	Drug	RxNorm Extension	Clinical Drug		OMOP456198	20170824	20260605	U
 43136214	prasugrel 10 MG Delayed Release Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP459268	20170824	20991231	
 43136799	bosutinib 100 MG Delayed Release Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP464722	20170824	20991231	
 43138437	voriconazole 200 MG Delayed Release Oral Tablet	Drug	RxNorm Extension	Clinical Drug	S	OMOP479274	20170824	20991231	
