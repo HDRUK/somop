@@ -206,6 +206,8 @@ def generate(
         if cfg.specimen.items
         else None
     )
+    spec_min = np.array([it.min_per_person for it in cfg.specimen.items], dtype=np.int64)
+    spec_max = np.array([it.max_per_person for it in cfg.specimen.items], dtype=np.int64)
 
     # LOCATION — static reference table, written once before the chunk loop
     location_ids: list = []
@@ -479,6 +481,11 @@ def generate(
         # SPECIMEN
         if cfg.specimen.enabled and cfg.specimen.items:
             counts, total, item_idx, offsets = _sample_offsets(rng, size, np.clip(spec_p, 0, 1))
+            if total and spec_max.max() > 1:
+                repeats = rng.integers(spec_min[item_idx], spec_max[item_idx] + 1)
+                item_idx = np.repeat(item_idx, repeats)
+                offsets = np.repeat(offsets, repeats)
+                total = int(repeats.sum())
             if total:
                 _write_events(
                     "spec", Specimen, total, item_idx, offsets, spec_ids_arr, start,

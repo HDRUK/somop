@@ -218,6 +218,8 @@ specimen:
   items:
     - concept_id: 4001225
       p: 0.20
+      min_per_person: 1   # optional, per concept: rows per hit drawn uniformly
+      max_per_person: 20  # from this range (both default to 1)
 
 death:
   p: 0.05

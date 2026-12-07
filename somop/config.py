@@ -1,6 +1,6 @@
 from __future__ import annotations
 from typing import Dict, List, Optional, Literal
-from pydantic import BaseModel, Field, conint, confloat, validator, PositiveInt
+from pydantic import BaseModel, Field, conint, confloat, validator, model_validator, PositiveInt
 
 
 class ThresholdSwitch(BaseModel):
@@ -29,6 +29,21 @@ class TableConfig(BaseModel):
 
     enabled: bool = True
     items: List[Item] = Field(default_factory=list)
+
+
+class SpecimenItem(Item):
+    min_per_person: PositiveInt = 1
+    max_per_person: PositiveInt = 1
+
+    @model_validator(mode="after")
+    def max_not_below_min(self):
+        if self.max_per_person < self.min_per_person:
+            raise ValueError("max_per_person must be >= min_per_person")
+        return self
+
+
+class SpecimenConfig(TableConfig):
+    items: List[SpecimenItem] = Field(default_factory=list)
 
 
 class GenderProb(BaseModel):
@@ -138,7 +153,7 @@ class Config(BaseModel):
     condition: TableConfig = TableConfig()
     observation: TableConfig = TableConfig()
     procedure: TableConfig = TableConfig()
-    specimen: TableConfig = TableConfig()
+    specimen: SpecimenConfig = SpecimenConfig()
     death: DeathConfig = DeathConfig()
     location: LocationConfig = LocationConfig()
 
